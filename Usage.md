@@ -6,9 +6,9 @@ leaf works really simple. There are some actions that can be performed, some nee
 
 Leaf supports the following actions:
 
-- [update](update)
+- [update](#update)
 
-- [install](install) [packages]
+- [install](#install) [packages]
 
 ### update
 
