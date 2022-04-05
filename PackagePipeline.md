@@ -28,10 +28,10 @@ The leaf packages get extracted to the leaf cache directory, which normally is `
 The preinstall script of the package gets run if it exists, refer to the [article](Scripts) for further information.
 
 ## Deployment
-The data/ directory gets copied to the speciefied or default root path, using the `--root=` option this directory can be changed and packages can be deployed to other roots.
+The data/ directory gets copied to the specified or default root path, using the `--root=` option this directory can be changed and packages can be deployed to other roots. This really is the core installation step where "the magic happens", the system receives the files needed for using the package.
 
 ## Postinstall
 The postinstall script of the package gets run if it exists, refer to the [article](Scripts) for further information.
 
 ## .leafinstalled file
-A special file, normally in `/etc/leaf/installed/<package-name>.leafinstalled` gets created holding the name, description, dependencies and files held and provided by the installed package. This is needed for uninstallation support. Refer to the [article](Leafinstalled) for more information.
+A special file, normally in `/etc/leaf/installed/<package-name>.leafinstalled` gets created holding the name, description, dependencies and files held and provided by the installed package. This is needed for the removal of the package. Refer to the [article](Leafinstalled) for more information.
