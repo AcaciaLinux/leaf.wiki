@@ -3,6 +3,7 @@ leaf packages contain a file called `leaf.pkg` that holds some general informati
 
 	->	name
 	->	version
+	->	real_version
 	->	description
 	->	dependencies
 
@@ -16,8 +17,10 @@ The `leaf.pkg` file currently gets ignored by leaf, but it is highly recommended
 This is pretty self-explanatory, the name of the package.
 
 ### version
-This is the version string of the package. This HAS to match the version of the package when it is extracted, because leaf will use this string to construct the name of the `.leafpkg` file so this can lead leaf to failing the extraction or deployment process.
+This is the semantic version string of the package. This HAS to match the version of the package when it is extracted, because leaf will use this string to construct the name of the `.leafpkg` file so this can lead leaf to failing the extraction or deployment process.
 
+### real_version
+This is the continuous version number used for recognizing updates to packages and comparing package versions
 ### description
 The package description in ONE LINE, newlines start a new key!
 
