@@ -1,15 +1,35 @@
-# Package list format
+# Package list
 
-Leaf uses a very simple package and package list format, it is human readable and uses a very simple syntax to make it easy and fast to parse
+The leaf package list is a file that gets referred to by leaf when it wants to know which packages are available in which version. It is human readable and newline based which allows for eventual tweaking by hand. Every new line in this list represents a new package except empty lines, those get ignored.
 
-# Base format
+## Format
 
-(package name);(package version string);package description;[dependency1][dependency2];(downstream url)
+The basic format looks as follows:
 
-### Example:
+```text
+<package_name>;<real_version>;<versionString>;<description>;[dep1][dep2];url
+```
 
-`seed;0.1;The AcaciaLinux installer;[python][gtk];https://.../AcaciaLinux/seed/.../`
+#### package_name
 
-`leaf;0.1;The AcaciaLinux package manager;[gcc][cmake];https://.../AcaciaLinux/leaf/.../.../`
+The name of the package
 
-As the format already implies, the use of ';', '[' and ']' is not allowed. These symbols are reserved for the format, we are working on a way to make these symbols usable in later releases
+#### real_version
+
+The continous version number
+
+#### versionString
+
+The semantic versioning string
+
+#### description
+
+A short description of the package contents
+
+#### dependencies
+
+Dependencies get encapsulated between square brackets: **[dependency1][dependency2]**, versions of dependencies are not supported.
+
+#### url
+
+The url leaf has to fetch the package from. This allows for packages to be hosted on other servers and removing the load from the mein server.
