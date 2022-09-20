@@ -12,6 +12,6 @@ The options to configure leaf are the following:
 
 #### root
 
-Leaf has two ways of dericting its package installations, the `--root` option and this option in its config. The contents of this config option get appended to the contents of the `--root` flag if specified. This allows leaf to operate in a wide range of environments.
+Leaf has two ways of directing its package installations, the `--root` option and this option in its config. The contents of this config option get appended to the contents of the `--root` flag if specified. This allows leaf to operate in a wide range of environments.
 
 
