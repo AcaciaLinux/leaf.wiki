@@ -7,7 +7,7 @@ An example hook file may look as follows:
 action = install,remove
 packages = linux-lts,linux*
 when = post
-rundep = coreutils
+rundeps = [coreutils]
 exec = /path/to/my/hook/execution myFlags
 ```
 ## action
