@@ -1,5 +1,7 @@
 # Index
+
 - [Home](Home)
+- [Building](Building)
 - [Usage](Usage)
 - [Scripts](Scripts)
 - [Package](Package)

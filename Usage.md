@@ -43,5 +43,3 @@ Options let you specify things that can't be expressed with flags:
 ### rootPath
 
 This is the path leaf will apply the packages to, this helps to rescue broken systems. Say you have your broken AcaciaLinux mounted at `/mnt/acacia`, you can install packages on it by using `leaf install --rootPath=/mnt/acacia mypackage`.
-
-
