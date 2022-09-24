@@ -4,15 +4,15 @@
 
 The build process is divided into these steps:
 
-1. Ensuring dependencies (not needed for static build)
+1. [Ensuring dependencies (not needed for static build)](#ensuring-dependencies)
 
-2. Obtaining the source code
+2. [Obtaining the source code](#obtaining-the-source-code)
 
-3. Configuring the build
+3. [Configuring the build](#configuring-the-build)
 
-4. Building
+4. [Building](#building)
 
-5. Installing
+5. [Installing](#installing)
 
 ## Ensuring dependencies
 
@@ -23,7 +23,6 @@ The build process is divided into these steps:
 - `libarchive`
 
 They can be installed through the package manager of your system.
-
 > **Note**
 > 
 > If you intend to build `leaf` as a static binary, you can skip this step, these will get built during the `leaf` build.
@@ -75,7 +74,7 @@ Using this option will lead the `leaf` binary to be statically linked to make it
 
 > **Note**
 > 
-> You need to configure `leaf` for this type of build, refer to the [Static build](#Static Build) section for further information.
+> You need to configure `leaf` for this type of build, refer to the [Static build](#static-build) section for further information.**
 
 #### BUILD_DOCS
 
