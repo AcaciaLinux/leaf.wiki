@@ -14,15 +14,19 @@ The file is newline-based, which allows for fast parsing. This file has to get p
 
 The first line contains the name of the installed package
 
-### Line 2 - Package version
+### Line 2 - Package real version
 
-The second line provides the installed version string of the package
+This line contains the real version of the installed package. It is needed for leaf to be able to see the differences between packages
 
-### Line 3 - Package dependency count
+### Line 3 - Package version
+
+This line provides the installed version string of the package
+
+### Line 4 - Package dependency count
 
 This line contains the package dependency amount. This HAS to match the dependency count, else parsing will result in wrong behavior.
 
-### Line 4 - Package file count
+### Line 5 - Package file count
 
 This line contains the amount of package files. This too has to match the count EXACTLY, else parsing will fail.
 
@@ -66,5 +70,3 @@ mytool
 ```
 
 and will be named `samplepackage.leafinstalled`.
-
-
